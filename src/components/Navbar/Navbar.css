@@ -1,0 +1,62 @@
+.navbar{
+  width: 100%;
+  height: 70px;
+
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+
+  padding: 0 4%;
+
+  background: #ffffff;
+  border-bottom: 1px solid #e5e7eb;
+
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+.logo{
+  width: 160px;
+  cursor: pointer;
+}
+
+.navbar-right{
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.profile{
+  width: 42px;
+  height: 42px;
+
+  border-radius: 50%;
+  object-fit: cover;
+
+  cursor: pointer;
+
+  border: 2px solid #ff6347;
+  transition: 0.3s;
+}
+
+.profile:hover{
+  transform: scale(1.08);
+}
+
+@media(max-width:768px){
+
+  .navbar{
+    height: 60px;
+    padding: 0 5%;
+  }
+
+  .logo{
+    width: 120px;
+  }
+
+  .profile{
+    width: 36px;
+    height: 36px;
+  }
+}

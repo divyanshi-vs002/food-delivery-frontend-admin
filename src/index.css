@@ -1,0 +1,85 @@
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@100..900&display=swap');
+
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Outfit", sans-serif;
+}
+
+html{
+  scroll-behavior: smooth;
+}
+
+body{
+  min-height: 100vh;
+  background: #f4f6f9;
+  color: #333;
+}
+
+a{
+  text-decoration: none;
+  color: inherit;
+}
+
+ul{
+  list-style: none;
+}
+
+button{
+  border: none;
+  outline: none;
+  cursor: pointer;
+  font-family: inherit;
+}
+
+input,
+textarea,
+select{
+  font-family: inherit;
+  outline: none;
+}
+
+img{
+  max-width: 100%;
+  display: block;
+}
+
+hr{
+  border: none;
+  height: 1px;
+  background: #e5e7eb;
+}
+
+/* Scrollbar */
+
+::-webkit-scrollbar{
+  width: 8px;
+}
+
+::-webkit-scrollbar-track{
+  background: #f1f1f1;
+}
+
+::-webkit-scrollbar-thumb{
+  background: tomato;
+  border-radius: 10px;
+}
+
+::-webkit-scrollbar-thumb:hover{
+  background: #e5533d;
+}
+
+/* Common Container */
+
+.container{
+  width: 90%;
+  margin: auto;
+}
+
+/* Admin Content */
+
+.app-content{
+  display: flex;
+  min-height: calc(100vh - 70px);
+}

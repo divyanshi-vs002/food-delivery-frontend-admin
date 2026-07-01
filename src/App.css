@@ -1,0 +1,43 @@
+.app {
+  width: 100%;
+  min-height: 100vh;
+  background: #f8f9fa;
+}
+
+.app-content {
+  display: flex;
+  width: 100%;
+}
+
+hr {
+  border: none;
+  height: 1px;
+  background: #e5e7eb;
+}
+
+/* Main Content Area (future pages) */
+
+.main-content {
+  flex: 1;
+  padding: 30px;
+}
+
+/* Tablet */
+
+@media (max-width: 900px) {
+  .app-content {
+    display: flex;
+  }
+
+  .main-content {
+    padding: 20px;
+  }
+}
+
+/* Mobile */
+
+@media (max-width: 600px) {
+  .main-content {
+    padding: 15px;
+  }
+}

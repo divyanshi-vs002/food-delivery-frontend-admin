@@ -1,0 +1,141 @@
+.add {
+  width: 100%;
+  padding: 30px;
+}
+
+.add form {
+  display: flex;
+  flex-direction: column;
+  gap: 25px;
+
+  max-width: 700px;
+}
+
+.flex-col {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+/* Upload Image */
+
+.add-img-upload img {
+  width: 140px;
+  cursor: pointer;
+
+  border: 2px dashed #d1d5db;
+  border-radius: 12px;
+  padding: 10px;
+
+  transition: 0.3s ease;
+}
+
+.add-img-upload img:hover {
+  border-color: tomato;
+}
+
+/* Labels */
+
+.add p {
+  font-size: 15px;
+  font-weight: 600;
+  color: #444;
+}
+
+/* Inputs */
+
+.add input,
+.add textarea,
+.add select {
+  width: 100%;
+
+  padding: 12px 15px;
+
+  border: 1px solid #d1d5db;
+  border-radius: 8px;
+
+  font-size: 14px;
+  outline: none;
+
+  transition: 0.3s ease;
+}
+
+.add input:focus,
+.add textarea:focus,
+.add select:focus {
+  border-color: tomato;
+  box-shadow: 0 0 0 3px rgba(255, 99, 71, 0.12);
+}
+
+.add textarea {
+  resize: vertical;
+}
+
+/* Category + Price */
+
+.add-category-price {
+  display: flex;
+  gap: 20px;
+}
+
+.add-category,
+.add-price {
+  flex: 1;
+}
+
+/* Button */
+
+.add-btn {
+  width: fit-content;
+
+  padding: 12px 30px;
+
+  border: none;
+  border-radius: 8px;
+
+  background: tomato;
+  color: white;
+
+  font-size: 15px;
+  font-weight: 600;
+
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+.add-btn:hover {
+  background: #e5533d;
+  transform: translateY(-2px);
+}
+
+/* Tablet */
+
+@media (max-width: 768px) {
+  .add {
+    padding: 20px;
+  }
+
+  .add-category-price {
+    flex-direction: column;
+  }
+
+  .add form {
+    max-width: 100%;
+  }
+}
+
+/* Mobile */
+
+@media (max-width: 480px) {
+  .add {
+    padding: 15px;
+  }
+
+  .add-img-upload img {
+    width: 110px;
+  }
+
+  .add-btn {
+    width: 100%;
+  }
+}

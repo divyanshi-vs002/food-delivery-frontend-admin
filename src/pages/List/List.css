@@ -1,0 +1,124 @@
+.list {
+  width: 100%;
+  padding: 30px;
+}
+
+.list > p {
+  font-size: 22px;
+  font-weight: 600;
+  color: #333;
+  margin-bottom: 20px;
+}
+
+.list-table {
+  width: 100%;
+  border: 1px solid #e5e7eb;
+  border-radius: 10px;
+  overflow: hidden;
+  background: #fff;
+}
+
+.list-table-format {
+  display: grid;
+  grid-template-columns: 80px 2fr 1.5fr 1fr 80px;
+  align-items: center;
+  gap: 15px;
+  padding: 15px 20px;
+  border-bottom: 1px solid #e5e7eb;
+}
+
+.list-table-format.title {
+  background: #f9fafb;
+  font-weight: 600;
+  color: #333;
+}
+
+.list-table-format:last-child {
+  border-bottom: none;
+}
+
+.list-table-format img {
+  width: 60px;
+  height: 60px;
+  object-fit: cover;
+  border-radius: 8px;
+}
+
+.list-table-format p {
+  margin: 0;
+  color: #555;
+  font-size: 14px;
+}
+
+/* Cross Button */
+
+.cursor {
+  color: #000;
+  font-size: 320px;
+  font-weight: 300;
+  cursor: pointer;
+  text-align: center;
+  line-height: 1;
+  transition: all 0.3s ease;
+}
+
+.cursor:hover {
+  color: #444;
+  transform: scale(1.15);
+}
+
+/* Tablet */
+
+@media (max-width: 768px) {
+  .list {
+    padding: 20px;
+  }
+
+  .list-table-format {
+    grid-template-columns: 60px 1.5fr 1fr 1fr 50px;
+    gap: 10px;
+    padding: 12px;
+  }
+
+  .list-table-format img {
+    width: 45px;
+    height: 45px;
+  }
+
+  .list-table-format p,
+  .list-table-format b {
+    font-size: 13px;
+  }
+
+  .cursor {
+    font-size: 28px;
+  }
+}
+
+/* Mobile */
+
+@media (max-width: 600px) {
+  .list {
+    padding: 15px;
+  }
+
+  .list-table-format {
+    grid-template-columns: 45px 1.2fr 1fr 1fr 35px;
+    gap: 6px;
+    padding: 10px;
+  }
+
+  .list-table-format img {
+    width: 35px;
+    height: 35px;
+  }
+
+  .list-table-format p,
+  .list-table-format b {
+    font-size: 11px;
+  }
+
+  .cursor {
+    font-size: 24px;
+  }
+}
